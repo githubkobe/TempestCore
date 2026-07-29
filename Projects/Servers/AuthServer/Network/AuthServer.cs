@@ -56,7 +56,7 @@ namespace AuthServer
             _server.Error += Error;
 
             //
-            // Initalize a list of ports
+            // Initialize a list of ports
             //
 
             ushort[] ports = { 38915, 38917 };
